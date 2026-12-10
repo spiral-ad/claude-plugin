@@ -9,5 +9,23 @@
     "name": "Filip Knyszewski"
   },
   "homepage": "https://spiral.ad",
-  "privacyPolicyUrl": "https://www.spiral.ad/privacy-policy"
+  "privacyPolicyUrl": "https://www.spiral.ad/privacy-policy",
+  "repository": "https://github.com/spiral-ad/claude-plugin",
+  "documentationUrl": "https://docs.spiral.ad/docs/public/api-reference/mcp",
+  "supportUrl": "mailto:support@spiral.ad",
+  "termsOfServiceUrl": "https://www.spiral.ad/terms-of-use",
+  "keywords": [
+    "ads",
+    "ad-intelligence",
+    "creative-research",
+    "creative-analytics",
+    "competitor-research",
+    "mobile-apps",
+    "user-acquisition",
+    "meta",
+    "tiktok",
+    "snapchat",
+    "google",
+    "marketing"
+  ]
 }
