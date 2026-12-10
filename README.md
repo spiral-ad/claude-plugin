@@ -1,13 +1,13 @@
 # Spiral for Claude Code
 
-Connect Claude Code to [Spiral](https://spiral.ad)'s hosted MCP server and work with ad intelligence through conversation. The plugin adds four skills that guide competitor research, connected-account performance analysis, creative production, and onboarding, so you can ask for what you want in plain language instead of selecting tools by hand.
+Connect Claude Code to [Spiral](https://spiral.ad)'s hosted MCP server and work with ad intelligence through conversation. The plugin adds three skills that guide competitor research, connected-account performance analysis, and onboarding, so you can ask for what you want in plain language instead of selecting tools by hand.
 
-Spiral indexes Meta and TikTok ads, brands, and advertiser pages, and connects to your own Meta ad accounts for private performance data. This plugin layers workflow guidance on top: which tool answers which question, how to compare metrics without mixing attribution windows, and when a creative action costs credits.
+Spiral indexes Meta, TikTok, Snapchat, and Google ads, brands, and advertiser pages, and connects to your own Meta ad accounts for private performance data. This plugin layers workflow guidance on top: which tool answers which question, how to compare metrics without mixing attribution windows, and when a creative action costs credits.
 
 ## Install
 
 ```
-/plugin marketplace add filipkny/spiral-claude-plugin
+/plugin marketplace add spiral-ad/claude-plugin
 /plugin install spiral@spiral
 ```
 
@@ -18,9 +18,8 @@ On first use, Claude Code prompts you to sign in and authorize access to your Sp
 | Skill | Use it for |
 | --- | --- |
 | `spiral-onboarding` | Understanding what Spiral offers and how to ask for it. Start here if you are new. |
-| `creative-research` | Competitor ads, category research, emerging creative patterns, and references worth testing. |
+| `creative-research` | Competitor ads, category research, emerging creative patterns, and references worth testing. Also saving ads to collections and tracking Meta pages. |
 | `creative-analytics` | Diagnosing winners and weak ads in your connected Meta accounts, and choosing the next test. |
-| `creative-generation` | Adapting, remixing, editing, and animating ad creative, plus collections and page tracking. |
 
 Claude selects the right skill from your request; you do not need to name it.
 
@@ -29,11 +28,11 @@ Claude selects the right skill from your request; you do not need to name it.
 - "What is Spiral and how do I get started?"
 - "Find competitor ads for a fitness tracking app."
 - "Which of my Meta ads underperformed last month, and what should I test next?"
-- "Adapt this reference ad for my product."
+- "What creative patterns do the top meditation apps rely on, and which are worth testing for my app?"
 
 ## Costs
 
-Research and analysis are read-only. Creative generation and editing charge credits per produced image, and animation charges per generated second. The `creative-generation` skill is written to confirm the source, target, variation count, and languages with you before submitting a paid batch — it will not start producing on an implied request.
+Most lookups are free. A few on-demand research tools, such as creative analysis, transcripts, review insights, and creative patterns, use Spiral credits; each tool's description states its price. Saving ads to collections and editing your app profile are free.
 
 ## Privacy
 

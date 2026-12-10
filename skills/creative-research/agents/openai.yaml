@@ -8,4 +8,4 @@ dependencies:
       value: "spiral"
       description: "Spiral ad intelligence and creative analysis"
       transport: "streamable_http"
-      url: "https://public-api.spiral.ad/mcp"
+      url: "https://public-api.spiral.ad/claude/mcp"

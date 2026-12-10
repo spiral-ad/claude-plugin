@@ -1,6 +1,6 @@
 ---
 name: creative-research
-description: Research competitor ads, emerging creative patterns, and transferable ideas with Spiral. Use for category research, competitor investigations, reference discovery, or deciding which new concepts to test for an app or game.
+description: Research competitor ads, emerging creative patterns, and transferable ideas with Spiral. Use for category research, competitor investigations, reference discovery, deciding which new concepts to test for an app or game, or saving ads to collections and tracking Meta pages.
 ---
 
 # Creative research
@@ -68,4 +68,18 @@ For exploratory research, explain the meaningful similarities, differences, and 
 
 Default to strategic interpretation and transferable lessons, not advice to improve the researched brand. Do not automatically end with tests or an optimization plan. When the user identifies a competitor, the brand is clearly tracked by the user, or the user asks what to apply, connect relevant lessons to their product or goals where known. Keep the researched brand in third person and make product fit explicit; tracking alone does not establish direct competition. When recommendations are requested, explain why they follow from the findings and prioritize them against the user’s objective. For creative tests, consider product fit, evidence strength, distinctness from known existing tests, and execution feasibility. Connect each concept to its source mechanism, intended audience, supported promise, proposed adaptation, and learning objective. Scale execution detail to the requested deliverable; do not manufacture numerical precision or imply that competitor signals predict the user’s results.
 
-Close with the implication of the research: what the user can now understand or decide, and any next investigation that would materially change that conclusion. Carry references, product facts, hypotheses, and constraints into requested follow-on work. Research alone does not authorize saving collections, generating assets, or starting monitors.
+Close with the implication of the research: what the user can now understand or decide, and any next investigation that would materially change that conclusion. Carry references, product facts, hypotheses, and constraints into requested follow-on work. Research alone does not authorize saving collections or starting monitors.
+
+## Save ads to collections
+
+Saving is free and uncapped, but it is still an action on the user's account. Save only when asked.
+
+- `create_collection` creates an empty collection. Call it only when asked.
+- To save ads, first read the user's collections with `my_collections`, then call `save_ads_to_collection` with the chosen collection and the matching platform. Keep each platform's ad IDs and calls separate.
+- Report which ads were newly saved and which were already present.
+
+## Track Meta pages
+
+`meta_page_submit` and `meta_page_track_request_create` enqueue asynchronous work and are capped per organization per hour. Use them only when the user asks to submit or track a page; `meta_pages_find_by_url` is the read-only lookup.
+
+Acceptance is not ingestion, and REQUESTED is not approved or actively tracked. Distinguish suggested, requested, pending, and saved states when reporting. Reuse existing tracked identities to avoid duplicates, and never guess page IDs or brand associations. Neither tool is a generic competitor-list editor. Do not start research automatically after a tracking change.

@@ -2,7 +2,7 @@
   "mcpServers": {
     "spiral": {
       "type": "http",
-      "url": "https://public-api.spiral.ad/mcp"
+      "url": "https://public-api.spiral.ad/claude/mcp"
     }
   }
 }

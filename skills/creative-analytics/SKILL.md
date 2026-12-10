@@ -56,6 +56,4 @@ Follow the user's requested scope and depth. For each decision give the essentia
 
 When asked for win rate, define winner criteria, concept grouping, evaluation window, and the eligible tested-concept denominator. Report immature or untested concepts separately. Do not substitute asset count for concept count or compute portfolio-wide win rate from a top-ads sample.
 
-Carry the decision and creative context into production when requested. Do not silently generate assets, alter campaigns, or schedule recurring actions. Spiral's analytics tools provide insight; campaign changes require separately available publishing controls and user authorization. Describe learning in the result; claim persistent storage only after an authorized storage action succeeds.
-
-For recurring winner-triggered production, establish the winner rule, previously processed source IDs, and per-run image cap before paid dispatch. An initial historical audit does not establish which winner is new. Generate an immediate batch only when it is explicitly requested or satisfies the agreed trigger; state honestly when scheduling is unavailable.
+Carry the decision and creative context into follow-on work when requested. Do not silently alter campaigns or schedule recurring actions. Spiral's analytics tools provide insight; campaign changes require separately available publishing controls and user authorization. Describe learning in the result; claim persistent storage only after an authorized storage action succeeds.
