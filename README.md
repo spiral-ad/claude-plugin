@@ -27,7 +27,7 @@ Claude selects the right skill from your request; you do not need to name it.
 
 - "What is Spiral and how do I get started?"
 - "Find competitor ads for a fitness tracking app."
-- "Which of my Meta ads underperformed last month, and what should I test next?"
+- "What are some of the creative trends happening recently in the Photo & Video category?"
 - "What creative patterns do the top meditation apps rely on, and which are worth testing for my app?"
 
 ## Costs
