@@ -1,5 +1,5 @@
 {
-  "name": "spiral",
+  "name": "spiral-ad",
   "owner": {
     "name": "Spiral",
     "email": "filip@spiral.ad"
@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "spiral",
+      "name": "spiral-ad",
       "source": "./",
       "description": "Research Meta, TikTok, Snapchat & Google ads, spot creative trends, and analyze your Meta ad performance.",
       "version": "1.1.0",
