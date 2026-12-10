@@ -8,7 +8,7 @@ Spiral indexes Meta, TikTok, Snapchat, and Google ads, brands, and advertiser pa
 
 ```
 /plugin marketplace add spiral-ad/claude-plugin
-/plugin install spiral@spiral
+/plugin install spiral-ad@spiral-ad
 ```
 
 On first use, Claude Code prompts you to sign in and authorize access to your Spiral account. The endpoint and connection flow follow the [Spiral MCP documentation](https://docs.spiral.ad/docs/public/api-reference/mcp).

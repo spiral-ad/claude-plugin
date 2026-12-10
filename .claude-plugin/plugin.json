@@ -1,5 +1,6 @@
 {
-  "name": "spiral",
+  "name": "spiral-ad",
+  "displayName": "Spiral",
   "description": "Research Meta, TikTok, Snapchat & Google ads, spot creative trends, and analyze your Meta ad performance.",
   "version": "1.1.0",
   "icon": "./logo.png",
