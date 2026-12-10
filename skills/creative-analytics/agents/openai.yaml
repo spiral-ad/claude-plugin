@@ -6,6 +6,6 @@ dependencies:
   tools:
     - type: "mcp"
       value: "spiral"
-      description: "Spiral creative intelligence, analytics, and generation"
+      description: "Spiral ad intelligence and analytics"
       transport: "streamable_http"
-      url: "https://public-api.spiral.ad/mcp"
+      url: "https://public-api.spiral.ad/claude/mcp"
