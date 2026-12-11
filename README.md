@@ -1,17 +1,12 @@
 # Spiral for Claude Code
 
-Connect Claude Code to [Spiral](https://spiral.ad)'s hosted MCP server and work with ad intelligence through conversation. The plugin adds three skills that guide competitor research, connected-account performance analysis, and onboarding, so you can ask for what you want in plain language instead of selecting tools by hand.
+Connect Claude to Spiral's hosted MCP server and work with ad intelligence through conversation. The plugin adds three skills that guide competitor research, connected-account performance analysis, and onboarding, so you can ask for what you want in plain language instead of selecting tools by hand.
 
 Spiral indexes Meta, TikTok, Snapchat, and Google ads, brands, and advertiser pages, and connects to your own Meta ad accounts for private performance data. This plugin layers workflow guidance on top: which tool answers which question, how to compare metrics without mixing attribution windows, and when a creative action costs credits.
 
-## Install
+## Getting started
 
-```
-/plugin marketplace add spiral-ad/claude-plugin
-/plugin install spiral-ad@spiral-ad
-```
-
-On first use, Claude Code prompts you to sign in and authorize access to your Spiral account. The endpoint and connection flow follow the [Spiral MCP documentation](https://docs.spiral.ad/docs/public/api-reference/mcp).
+On first use, Claude prompts you to sign in and authorize access to your Spiral account.
 
 ## Skills
 
@@ -27,7 +22,7 @@ Claude selects the right skill from your request; you do not need to name it.
 
 - "What is Spiral and how do I get started?"
 - "Find competitor ads for a fitness tracking app."
-- "Which of my Meta ads underperformed last month, and what should I test next?"
+- "What are some of the creative trends happening recently in the Photo & Video category?"
 - "What creative patterns do the top meditation apps rely on, and which are worth testing for my app?"
 
 ## Costs
@@ -36,7 +31,7 @@ Most lookups are free. A few on-demand research tools, such as creative analysis
 
 ## Privacy
 
-Your requests are sent to Spiral's hosted MCP server. Connected ad-account data is private to your organization. See the [Spiral privacy policy](https://www.spiral.ad/privacy-policy).
+Your requests are sent to Spiral's hosted MCP server. Connected ad-account data is private to your organization. See the Spiral privacy policy linked from this listing.
 
 ## License
 
