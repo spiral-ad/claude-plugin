@@ -29,7 +29,7 @@ Help the user understand why this information is valuable, not just that it exis
 
 | Signal | Value for the user |
 | --- | --- |
-| Estimated downloads and app revenue | Identify apps worth studying and compare their scale and growth. |
+| Estimated app growth and revenue | Identify apps worth studying and compare their scale and growth. |
 | Active ads, linked Meta pages, and TikTok | Understand advertising activity and discover creative approaches across pages and platforms. |
 | EU reach | Understand advertising exposure and prioritize markets or creatives to investigate. |
 | Trending and winning ads | Discover emerging opportunities and established creative patterns. |
@@ -85,7 +85,7 @@ A user request to research or analyze is the handoff point. Selecting a product 
 | Competitor discovery, category or ad research, creative inspiration, or ideas to test | `creative-research` |
 | Analysis of the user’s connected Meta ad performance | `creative-analytics` |
 
-Load only the relevant available specialist skill. Carry the user’s request, selected product, confirmed positioning, constraints, and relevant references into it. Let that skill govern the workflow and deliverable; onboarding must not substitute its own mini research or analytics routine. If the required skill is unavailable, briefly explain the blocker and propose a concrete recovery step. Check supported skill discovery or setup guidance when available; otherwise offer to help locate or add the required skill and preserve the user’s request for resuming. Do not invent installation commands, UI steps, or capabilities, claim the skill ran, or substitute your own workflow. Avoid ending with only a vague promise to continue once it is available.
+Load only the relevant available specialist skill. Carry the user’s request, selected product, confirmed positioning, constraints, and relevant references into it. Let that skill govern the workflow and deliverable; onboarding must not substitute its own mini research or analytics routine. If the required skill is unavailable, briefly explain the blocker and propose a concrete recovery step. Check supported skill discovery or setup guidance when available; otherwise offer to help locate or add the required skill and preserve the user’s request for resuming. Do not invent setup commands, UI steps, or capabilities, claim the skill ran, or substitute your own workflow. Avoid ending with only a vague promise to continue once it is available.
 
 ## Keep the walkthrough conversational
 

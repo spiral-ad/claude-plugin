@@ -11,7 +11,7 @@ Use Spiral MCP as the primary source for connected-account performance data and 
 
 ## Set the measurement context
 
-Resolve the account with `get_ad_accounts`; read `get_ad_account_details` for its conversion event, currency, reporting context, and associated app. Reuse known product context, previous tests, and user targets. A configured trial or install CPA is not customer acquisition cost. Without a business target, describe relative performance and ask for the target only when an absolute profitability or scaling decision depends on it.
+Resolve the account with `get_ad_accounts`; read `get_ad_account_details` for its conversion event, currency, reporting context, and associated app. Reuse known product context, previous tests, and user targets. A configured trial or signup CPA is not customer acquisition cost. Without a business target, describe relative performance and ask for the target only when an absolute profitability or scaling decision depends on it.
 
 Before comparing or aggregating performance, read [metric-semantics.md](references/metric-semantics.md). Align dates, events, currency, and unit of analysis. State material freshness or coverage limits. Missing data and zero performance are different.
 
@@ -23,7 +23,7 @@ When the selected conversion count is missing, verify the configured event and r
 
 Use `get_ad_account_ads` to find a relevant, manageable sample. Include meaningful spend and weaker comparators, not only low-CPA ads. Distinguish insufficiently tested ads from supported poor performance; apply user benchmarks and data sufficiency judgment rather than universal conversion-count or spend thresholds.
 
-Use `get_ad_insight_details` for selected ads and `get_ad_insight_creative_analysis` to inspect their creative. For changes over time, use date-bounded `get_ad_insight_daily`; use account or ad breakdown tools when audience/placement mix is relevant. A single bad day does not establish fatigue. Compare multi-day patterns and consider spend shifts, audience mix, tracking, or funnel changes where evidence is available.
+Use `get_ad_insight_details` for selected ads and `get_ad_insight_creative_analysis` to inspect their creative. For changes over time, use date-bounded `get_ad_insight_daily`; use account or ad breakdown tools when audience or placement mix is relevant. A single bad day does not establish fatigue. Compare multi-day patterns and consider spend shifts, audience mix, tracking, or funnel changes where evidence is available.
 
 Treat creative analysis as fallible. Prefer measured media dimensions over an analyzer's aspect-ratio label; inspect the source or qualify material contradictions. Visible revenue claims, dashboard numbers and illustrative mockups show what an ad communicates, not independently verified performance or customer proof.
 
