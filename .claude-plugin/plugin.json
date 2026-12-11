@@ -2,7 +2,7 @@
   "name": "spiral-ad",
   "displayName": "Spiral - Mobile app ads",
   "description": "Research Meta, TikTok, Snapchat & Google ads, spot creative trends, and analyze your Meta ad performance.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "icon": "./logo.png",
   "license": "LicenseRef-Proprietary",
   "author": {
@@ -12,7 +12,7 @@
   "privacyPolicyUrl": "https://www.spiral.ad/privacy-policy",
   "repository": "https://github.com/spiral-ad/claude-plugin",
   "documentationUrl": "https://docs.spiral.ad/docs/public/api-reference/mcp",
-  "supportUrl": "mailto:support@spiral.ad",
+  "supportUrl": "https://www.spiral.ad",
   "termsOfServiceUrl": "https://www.spiral.ad/terms-of-use",
   "keywords": [
     "ads",
